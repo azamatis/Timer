@@ -3,7 +3,7 @@ use crate::services::audio::AudioEngine;
 use crate::ui::screens::focus_screen::FocusScreen;
 use gpui::{App, AppContext, Application, Bounds, WindowBounds, WindowOptions, px, size};
 use tracing::error;
-//test v3 test
+//test v3 test  new commit to the test branch new commit
 // define width, height
 const WINDOW_WIDTH: f32 = 390.0;
 const WINDOW_HEIGHT: f32 = 800.0;
